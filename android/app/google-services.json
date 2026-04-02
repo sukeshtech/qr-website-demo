@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508352178612",
+    "project_id": "qr-website-demos",
+    "storage_bucket": "qr-website-demos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508352178612:android:57bfe18e00587db11baae1",
+        "android_client_info": {
+          "package_name": "com.example.qr_website_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBST5pPSVAtydHsAEmwcQd4tz5-eTqWRr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
